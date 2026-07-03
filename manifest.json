@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Универсальный Конвертер Валют",
+  "version": "1.0",
+  "description": "Автоматически переводит иностранную валюту и крипту в рубли",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
